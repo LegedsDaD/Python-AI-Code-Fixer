@@ -40,6 +40,7 @@ Automatically detect, analyze, and fix Python code using AI.
 ---
 
 ## Getting Started
+Note:- It requires an API tokwn from OpenAi paste it in the space that is given in the code
 
 ### Prerequisites
 
